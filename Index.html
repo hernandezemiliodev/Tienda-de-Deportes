@@ -1,47 +1,228 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tienda de Deportes</title>
-
-<link rel="stylesheet" href="style.css">
-
+    <title>SportZone - Tienda de Deportes</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
- <div id="header" class="header">
 
-<h1> Tienda de Deportes </h1>
+   <nav id="navbar" class="navbar">
+    <span class="logo">SportZone</span>
+    <div class="nav-links">
+        <a href="index.html" class="active" >Inicio</a>
+        <a href="hombres.html">Hombres</a>
+        <a href="mujeres.html">Mujeres</a>
+        <a href="ninos.html">Niños</a>
+        <a href="mas_vendidos.html">Más vendidos</a>
+        <a href="productos.html">Productos</a>
+    </div>
+    <div class="nav-right">
+        <a href="buscar.html">Buscar</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="#" class="btn-favoritos" title="Favoritos">&#9825;</a>
+        <a href="login.html" class="btn-login">Iniciar sesión</a>
+    </div>
+</nav>
 
- </div>
+<div id="bannerPrincipal" class="banner">
+    <img src="https://images.pexels.com/photos/2300334/pexels-photo-2300334.jpeg?_gl=1*1x4eoke*_ga*MjAyMDIxOTMwNi4xNzE2MzU3NjQz*_ga_8JE65Q40S6*czE3NzU0Mzc4NzIkbzI0JGcxJHQxNzc1NDM4MDQwJGo1OSRsMCRoMA.." alt="Nuevo modelo" class="banner-bg">
+    <div class="banner-overlay"></div>
+    <div class="banner-content">
+        <span class="banner-tag">Nuevo modelo 2026</span>
+        <h1 class="banner-title">Domina<br><span>cada</span><br>terreno.</h1>
+        <p class="banner-subtitle">Tecnología de alto rendimiento diseñada para atletas que no se detienen.</p>
+        <div class="banner-buttons">
+            <button class="btn-primary">Comprar ahora</button>
+            <button class="btn-secondary">Ver colección</button>
+        </div>
+    </div>
+</div>
+<!-- CATEGORÍAS -->
+<section class="categorias">
+    <h2 class="seccion-titulo">Compra por categoría</h2>
+    <div class="categorias-grid">
 
- <div id="navbar1" class="navbar">
+        <a href="hombres.html" class="categoria-card">
+            <img src="https://media.istockphoto.com/id/1149241593/es/foto/hombre-haciendo-ejercicio-de-entrenamiento-cruzado-con-cuerda.jpg?b=1&s=612x612&w=0&k=20&c=mp7sJgPA2ukWORtsJ8Rf-SW8hBb6APa6_umetNRoYSU=" alt="Hombres">
+            <div class="categoria-overlay">
+                <span>Hombres</span>
+                <p>Ver colección →</p>
+            </div>
+        </a>
 
-        <a href="#">Inicio</a>
-        <a href="#">Productos</a>
-        <a href="#">Contacto</a>
-        <a href="#">Hombres</a>
-        <a href="#">Mujeres</a>
-        <a href="#">Niños</a>
-        <a href="#">Los mas vendidos</a>
-        <a href="#">Buscar</a> 
+        <a href="mujeres.html" class="categoria-card">
+            <img src="https://images.pexels.com/photos/34079454/pexels-photo-34079454.jpeg?_gl=1*1hcz45l*_ga*MjAyMDIxOTMwNi4xNzE2MzU3NjQz*_ga_8JE65Q40S6*czE3NzU0NDEzNTUkbzI1JGcxJHQxNzc1NDQxNDM3JGo2MCRsMCRoMA.." alt="Mujeres">
+            <div class="categoria-overlay">
+                <span>Mujeres</span>
+                <p>Ver colección →</p>
+            </div>
+        </a>
 
- </div>
-
- 
-
-
-    <div id="bannerPrincipal" class="banner">
-
-<p> Prueba nuestro nuevo modelo </p>
+        <a href="ninos.html" class="categoria-card">
+            <img src="https://images.pexels.com/photos/26283684/pexels-photo-26283684.jpeg?_gl=1*85euq5*_ga*MjAyMDIxOTMwNi4xNzE2MzU3NjQz*_ga_8JE65Q40S6*czE3NzU0NDEzNTUkbzI1JGcxJHQxNzc1NDQxNDkxJGo2JGwwJGgw" alt="Niños">
+            <div class="categoria-overlay">
+                <span>Niños</span>
+                <p>Ver colección →</p>
+            </div>
+        </a>
 
     </div>
-
-
-    <div>
-
-        <p>Contactanos </p>
+</section>
+<!-- PRODUCTOS DESTACADOS -->
+<section class="productos">
+    <div class="productos-header">
+        <h2 class="seccion-titulo">Lo más nuevo</h2>
+        <a href="productos.html" class="ver-todos">Ver todos →</a>
     </div>
-<script src="script.js"></script>
+
+    <div class="productos-grid">
+
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg" alt="Zapatillas Running">
+                <button class="producto-favorito" title="Agregar a favoritos">&#9825;</button>
+                <span class="producto-badge">Nuevo</span>
+            </div>
+            <div class="producto-info">
+                <p class="producto-categoria">Hombres · Running</p>
+                <h3 class="producto-nombre">Zapatilla Pro Runner X1</h3>
+                <p class="producto-precio">$1,299</p>
+                <button class="btn-agregar">Agregar al carrito</button>
+            </div>
+        </div>
+
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg" alt="Tenis">
+                <button class="producto-favorito" title="Agregar a favoritos">&#9825;</button>
+                <span class="producto-badge producto-badge-oferta">-20%</span>
+            </div>
+            <div class="producto-info">
+                <p class="producto-categoria">Mujeres · Training</p>
+                <h3 class="producto-nombre">Tenis Flex Mujer</h3>
+                <p class="producto-precio">$899 <span class="precio-tachado">$1,099</span></p>
+                <button class="btn-agregar">Agregar al carrito</button>
+            </div>
+        </div>
+
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="https://images.pexels.com/photos/35571112/pexels-photo-35571112.jpeg?_gl=1*raz08x*_ga*MjAyMDIxOTMwNi4xNzE2MzU3NjQz*_ga_8JE65Q40S6*czE3NzU0NDEzNTUkbzI1JGcxJHQxNzc1NDQxNTYzJGoyNiRsMCRoMA.." alt="Balón">
+                <button class="producto-favorito" title="Agregar a favoritos">&#9825;</button>
+            </div>
+            <div class="producto-info">
+                <p class="producto-categoria">Fútbol · Accesorios</p>
+                <h3 class="producto-nombre">Balón Match Pro Vintage</h3>
+                <p class="producto-precio">$450</p>
+                <button class="btn-agregar">Agregar al carrito</button>
+            </div>
+        </div>
+
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="https://images.pexels.com/photos/8941575/pexels-photo-8941575.jpeg?_gl=1*1l0xaan*_ga*MjAyMDIxOTMwNi4xNzE2MzU3NjQz*_ga_8JE65Q40S6*czE3NzU0NDEzNTUkbzI1JGcxJHQxNzc1NDQxNzUwJGo2JGwwJGgw" alt="Ropa deportiva">
+                <button class="producto-favorito" title="Agregar a favoritos">&#9825;</button>
+                <span class="producto-badge">Nuevo</span>
+            </div>
+            <div class="producto-info">
+                <p class="producto-categoria">Niños · Ropa</p>
+                <h3 class="producto-nombre">Conjunto Deportivo Kids</h3>
+                <p class="producto-precio">$649</p>
+                <button class="btn-agregar">Agregar al carrito</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+    <div id="contactanos" class="contacto">
+        <div>
+            <p>Contáctanos</p>
+            <span>Estamos para ayudarte en lo que necesites</span>
+        </div>
+        <button class="btn-contacto">Escribir ahora</button>
+    </div>
+
+    <script src="script.js"></script>
 </body>
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-top">
+
+        <div class="footer-marca">
+            <span class="footer-logo">SportZone</span>
+            <p>Equipamiento deportivo de alto rendimiento para atletas de todos los niveles.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Tienda</h4>
+            <a href="hombres.html">Hombres</a>
+            <a href="mujeres.html">Mujeres</a>
+            <a href="ninos.html">Niños</a>
+            <a href="mas_vendidos.html">Más vendidos</a>
+            <a href="productos.html">Productos</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Ayuda</h4>
+            <a href="contacto.html">Contáctanos</a>
+            <a href="#">Envíos y devoluciones</a>
+            <a href="#">Preguntas frecuentes</a>
+            <a href="#">Tallas</a>
+        </div>
+
+        <div class="footer-social">
+            <h4>Síguenos</h4>
+            <div class="social-iconos">
+
+                <a href="#" title="Instagram" class="social-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <rect x="2" y="2" width="20" height="20" rx="5"/>
+                        <circle cx="12" cy="12" r="5"/>
+                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                    </svg>
+                </a>
+
+                <a href="#" title="Facebook" class="social-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                    </svg>
+                </a>
+
+                <a href="#" title="Twitter / X" class="social-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                </a>
+
+                <a href="#" title="TikTok" class="social-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/>
+                    </svg>
+                </a>
+
+                <a href="#" title="YouTube" class="social-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
+                        <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/>
+                    </svg>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 SportZone. Todos los derechos reservados.</p>
+        <div class="footer-bottom-links">
+            <a href="#">Privacidad</a>
+            <a href="#">Términos</a>
+            <a href="#">Cookies</a>
+        </div>
+    </div>
+</footer>
 </html>
+
